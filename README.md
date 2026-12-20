@@ -1,2 +1,8 @@
 # RD8Toolkit
-Objedinjeni CLI alat: lozinke, IP geolokacija, skreper citata
+
+Objedinjeni CLI alat: generator lozinki, IP geolokacija, skreper citata.
+
+## Instalacija
+
+```bash
+pip install requests beautifulsoup4 pyperclip
